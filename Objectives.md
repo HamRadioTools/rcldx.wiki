@@ -1,0 +1,6 @@
+1. Low Latency: Natural travel from telnet polling -> real-time updates.
+1. Scalable & resilient: Enable multi-broker setups.
+1. Fine-grained filtering: Enable subscribing only to relevant spots/bands.
+1. Mobile-friendly: Able to works smoothly on smartphones and tablets.
+1. Security: Addition of TLS encryption, AuthN & AuthZ with OAuth2, JWT, etc…
+1. Easier Integration: Able to allow connecting from tools such us Grafana, InfluxDB, Node-RED, Home Assistant, etc…
