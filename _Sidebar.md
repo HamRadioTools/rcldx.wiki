@@ -1,0 +1,7 @@
+1. [Home](https://github.com/jgonfsbl/rcldx/wiki)
+1. [Intro](https://github.com/jgonfsbl/rcldx/wiki/Intro)
+1. [Objectives](https://github.com/jgonfsbl/rcldx/wiki/Objectives)
+1. [Arguments in favor of a new service](https://github.com/jgonfsbl/rcldx/wiki/Arguments-in-favor-of-a-new-service)
+1. [Potential chalenges](https://github.com/jgonfsbl/rcldx/wiki/Potential-challenges)
+1. [Architectural overview](https://github.com/jgonfsbl/rcldx/wiki/Architectural-overview)
+1. [MQTT topic structure DRAFT](https://github.com/jgonfsbl/rcldx/wiki/MQTT-topic-structure-DRAFT)
