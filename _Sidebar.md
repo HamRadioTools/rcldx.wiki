@@ -5,3 +5,4 @@
 1. [Potential chalenges](https://github.com/jgonfsbl/rcldx/wiki/Potential-challenges)
 1. [Architectural overview](https://github.com/jgonfsbl/rcldx/wiki/Architectural-overview)
 1. [MQTT topic structure DRAFT](https://github.com/jgonfsbl/rcldx/wiki/MQTT-topic-structure-DRAFT)
+1. [Core Team, Collaborators & Patreons](https://github.com/jgonfsbl/rcldx/wiki/Core-Team,-Colaborators-and-Patreons)
