@@ -8,4 +8,4 @@ Finally, now in 2025, the combination of better knowledge (I'm not saying I know
 
 For those with interest in a quick resume on what this project is all about this is your headline: **we are about to rebuild the cluster service. The new technology will be based in MQTT and will provide support to multiple initiatives, not only DX or contesting FOR FREE & FOREVER**.
 
-In you want to know more, keep reading. 
+In you are interested and want to know more, keep reading. 
