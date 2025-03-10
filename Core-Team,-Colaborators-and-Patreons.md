@@ -8,10 +8,10 @@
 * EA1RCL (historical)
 
 ### Individuals
-* EB1TR, Fabian Malnero
-* EA1ITM, José Molina
-* EA4ETJ, Eduardo Olmo
+* EB1TR, Fabian Malnero: provided a review on the first draft. 
+* EA1ITM, José Molina: provides active support. 
+* EA4ETJ, Eduardo Olmo: provides active support. 
 
 
 # Patreons
-None (yet)
+* SAFE BYTE LABS SL (https://safebytelabs.com) provides core server infrastructure resources. 
