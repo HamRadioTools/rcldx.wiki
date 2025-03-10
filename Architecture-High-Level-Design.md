@@ -1,7 +1,6 @@
-# Introduction
 RCLDX is a global radio cluster system designed to aggregate and distribute real-time DX spots and radio communication data among amateur radio operators. The system leverages MQTT-based messaging and a multi-layered architecture to ensure high availability, low latency, and efficient data propagation across a distributed network of servers.
 
-# Architecture Overview
+# High Level Design (HLD)
 The architecture is composed of three key layers:
 
 - Core Layer – A globally distributed network of high-performance MQTT servers (already deployed).  
