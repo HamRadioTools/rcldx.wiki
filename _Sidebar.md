@@ -10,5 +10,8 @@
     1. [Message propagation and filtering](https://github.com/jgonfsbl/rcldx/wiki/Message-Propagation-and-Filtering)
 1. Infrastructure  
     1. [Overview](https://github.com/jgonfsbl/rcldx/wiki/Infrastructure-overview)
+    1. [C4 Level 1](https://github.com/jgonfsbl/rcldx/wiki/Infrastructure-C4L1)
+    1. [Global design](https://github.com/jgonfsbl/rcldx/wiki/Infrastructure-design)
 
 1. [Core Team, Collaborators & Patreons](https://github.com/jgonfsbl/rcldx/wiki/Core-Team,-Colaborators-and-Patreons)
+1. [Engage with the Community](https://discord.gg/AWmarVQ9cQ)
