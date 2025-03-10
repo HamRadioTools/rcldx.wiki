@@ -8,9 +8,9 @@
 * EA1RCL (historical)
 
 ### Individuals
-* EB1TR, Fabian Malnero: provided a review on the first draft. 
-* EA1ITM, José Molina: provides active support. 
-* EA4ETJ, Eduardo Olmo: provides active support. 
+* EB1TR, Fabian Malnero: provided a review on the first documented draft. 
+* EA1ITM, José Molina: provides active support on Community Discord. 
+* EA4ETJ, Eduardo Olmo: provides active support on Community Discord. 
 
 
 # Patreons
