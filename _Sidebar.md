@@ -4,5 +4,7 @@
 1. [Arguments in favor of a new service](https://github.com/jgonfsbl/rcldx/wiki/Arguments-in-favor-of-a-new-service)
 1. [Potential chalenges](https://github.com/jgonfsbl/rcldx/wiki/Potential-challenges)
 1. [Architectural overview](https://github.com/jgonfsbl/rcldx/wiki/Architectural-overview)
+1. [Architectural high level design (HLD)]{https://github.com/jgonfsbl/rcldx/wiki/Architecture-High-Level-Design}
 1. [MQTT topic structure DRAFT](https://github.com/jgonfsbl/rcldx/wiki/MQTT-topic-structure-DRAFT)
+1. [Message propagation and filtering]{https://github.com/jgonfsbl/rcldx/wiki/Message-Propagation-and-Filtering}
 1. [Core Team, Collaborators & Patreons](https://github.com/jgonfsbl/rcldx/wiki/Core-Team,-Colaborators-and-Patreons)
