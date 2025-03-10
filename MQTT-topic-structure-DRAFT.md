@@ -60,7 +60,7 @@ Message topics are meant to notify others on relevant and/or particular informat
 
 
 * **Propagation Alert**: Example for an E-Skip opening detected on 6m.  
-    [[payload]](https://github.com/jgonfsbl/rcldx/tree/dev/specs-json) `rcldx/message/propagation/alert/6m`
+    [[payload]](https://github.com/jgonfsbl/rcldx/blob/dev/specs-json/propagation.json) `rcldx/message/propagation/alert/6m`
 
 * **Chat Message**: Example for a General chat message for all users.  
     [[payload]](https://github.com/jgonfsbl/rcldx/blob/dev/specs-json/chat.json) `rcldx/message/chat`
