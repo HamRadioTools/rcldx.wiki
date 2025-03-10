@@ -22,10 +22,10 @@ Activities that classify well on global are contest, RBN and WSPR:
     [[payload]](https://github.com/jgonfsbl/rcldx/blob/dev/specs-json/contest.json) `rcldx/global/contest/spot/py2zpx/20m`
 
 * **Reverse Beacon Network (RBN) spot**: Example for a CW Skimmer report for PY2ZPX on 10m.  
-    [[payload]](#) `rcldx/global/rbn/spot/py2zpx/10m`
+    [[payload]](https://github.com/jgonfsbl/rcldx/blob/dev/specs-json/rbn.json) `rcldx/global/rbn/spot/py2zpx/10m`
 
 * **WSPR spot**: Example for a WSPR spot.  
-    [[payload]](https://github.com/jgonfsbl/rcldx/blob/dev/specs-json/rbn.json) `rcldx/global/wspr/spot/py2zpx/30m`
+    [[payload]](https://github.com/jgonfsbl/rcldx/blob/dev/specs-json/wspr.json) `rcldx/global/wspr/spot/py2zpx/30m`
 
 
 # Special topics
