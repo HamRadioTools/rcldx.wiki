@@ -15,4 +15,4 @@
     1. [Global design](https://github.com/jgonfsbl/rcldx/wiki/Infrastructure-design)
 
 1. [Core Team, Collaborators & Patreons](https://github.com/jgonfsbl/rcldx/wiki/Core-Team,-Colaborators-and-Patreons)
-1. [Engage with the Community](https://discord.gg/AWmarVQ9cQ)
+1. [Engage with the Community on Discord](https://discord.gg/AWmarVQ9cQ)
