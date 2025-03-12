@@ -2,7 +2,10 @@ RCLDX is a global radio cluster system designed to aggregate and distribute real
 
 ![C4 Level 1](https://github.com/jgonfsbl/rcldx/blob/dev/diagrams/rcldx_c4l1.png)
 
-# High Level Design (HLD)
+XXX
+
+![C4 Level 2](https://github.com/jgonfsbl/rcldx/blob/dev/diagrams/rcldx_c4l2.png)
+
 The architecture is composed of three key layers:
 
 - Core Layer – A globally distributed network of high-performance MQTT servers (already deployed).  
