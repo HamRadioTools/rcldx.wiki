@@ -9,9 +9,7 @@
         1. [High level design (HLD)](https://github.com/jgonfsbl/rcldx/wiki/Architecture-High-Level-Design)
         1. [MQTT topic structure](https://github.com/jgonfsbl/rcldx/wiki/MQTT-topic-structure-DRAFT)
         1. [Message propagation and filtering](https://github.com/jgonfsbl/rcldx/wiki/Message-Propagation-and-Filtering)
-    1. Infrastructure  
-        1. [C4 Level 1](https://github.com/jgonfsbl/rcldx/wiki/Infrastructure-C4L1)  
-        1. [C4 Level 2](https://github.com/jgonfsbl/rcldx/wiki/Infrastructure-C4L2)  
+    1. Infrastructure   
         1. [Global design](https://github.com/jgonfsbl/rcldx/wiki/Infrastructure-design)  
 
 1. [Core Team, Collaborators & Patreons](https://github.com/jgonfsbl/rcldx/wiki/Core-Team,-Colaborators-and-Patreons)
