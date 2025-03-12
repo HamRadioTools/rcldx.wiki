@@ -6,7 +6,6 @@
 
 1. Architecture  
     1. Software
-        1. [Overview](https://github.com/jgonfsbl/rcldx/wiki/Architectural-overview)
         1. [High level design (HLD)](https://github.com/jgonfsbl/rcldx/wiki/Architecture-High-Level-Design)
         1. [MQTT topic structure DRAFT](https://github.com/jgonfsbl/rcldx/wiki/MQTT-topic-structure-DRAFT)
         1. [Message propagation and filtering](https://github.com/jgonfsbl/rcldx/wiki/Message-Propagation-and-Filtering)
