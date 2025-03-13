@@ -13,5 +13,7 @@
     1. Infrastructure   
         1. [Overview](https://github.com/jgonfsbl/rcldx/wiki/Infrastructure-overview)  
 
+1. [Current status](https://github.com/jgonfsbl/rcldx/wiki/Current-status)
+
 1. [Core Team, Collaborators & Patreons](https://github.com/jgonfsbl/rcldx/wiki/Core-Team,-Colaborators-and-Patreons)
 1. [Engage with the Community on Discord](https://discord.gg/AWmarVQ9cQ)
