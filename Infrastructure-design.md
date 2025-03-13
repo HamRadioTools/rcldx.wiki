@@ -1,0 +1,1 @@
+![RCLDX network structure](https://github.com/jgonfsbl/rcldx/blob/dev/diagrams/rcldx_structure.png)
