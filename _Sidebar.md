@@ -11,7 +11,7 @@
         1. [MQTT topic structure](https://github.com/jgonfsbl/rcldx/wiki/MQTT-topic-structure)
         1. [Message propagation and filtering](https://github.com/jgonfsbl/rcldx/wiki/Message-Propagation-and-Filtering)
     1. Infrastructure   
-        1. [Global design](https://github.com/jgonfsbl/rcldx/wiki/Infrastructure-overview)  
+        1. [Overview](https://github.com/jgonfsbl/rcldx/wiki/Infrastructure-overview)  
 
 1. [Core Team, Collaborators & Patreons](https://github.com/jgonfsbl/rcldx/wiki/Core-Team,-Colaborators-and-Patreons)
 1. [Engage with the Community on Discord](https://discord.gg/AWmarVQ9cQ)
