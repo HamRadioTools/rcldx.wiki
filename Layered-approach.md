@@ -1,5 +1,5 @@
 
-The architecture is composed of three key layers:
+The proposed architecture is composed of three key layers:
 
 - Core Layer – A globally distributed network of high-performance MQTT servers (already deployed).  
 - Club Layer – Regional MQTT servers operated by local clubs, connected to the core layer.  
