@@ -1,6 +1,6 @@
 1. [Home](https://github.com/jgonfsbl/rcldx/wiki)
 1. [Intro](https://github.com/jgonfsbl/rcldx/wiki/Intro)
-1. [Objectives](https://github.com/jgonfsbl/rcldx/wiki/Objectives)
+1. [Objectives](https://github.com/jgonfsbl/rcldx/wiki/Project-objectives)
 1. [Arguments in favor of a new service](https://github.com/jgonfsbl/rcldx/wiki/Arguments-in-favor-of-a-new-service)
 1. [Potential challenges](https://github.com/jgonfsbl/rcldx/wiki/Potential-challenges)
 
