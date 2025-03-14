@@ -1,7 +1,8 @@
 # Core Team
-* EA1HET, Jonathan González
-* EA1GIY, Hugo Meré
-
+* EA1HET, Jonathan
+* EA1GIY, Hugo
+* EA4ETJ, Eduardo
+* EA4HPS, Daniel
 
 # Collaborators
 ### Organizations
@@ -10,7 +11,6 @@
 ### Individuals
 * EB1TR, Fabian Malnero: provided a review on the first documented draft. 
 * EA1ITM, José Molina: provides active support on Community Discord. 
-* EA4ETJ, Eduardo Olmo: provides active support on Community Discord. 
 
 
 # Patreons
